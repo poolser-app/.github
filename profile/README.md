@@ -8,7 +8,7 @@
 
 Poolser helps you monitor Uniswap v3 and v4 positions: portfolio value, unclaimed fees, fee history and price ranges across saved wallets.
 
-[Download for Mac](https://apps.apple.com/app/poolser/id6762252798) · [Product details](https://github.com/poolser-app/native#readme) · [Support](https://github.com/poolser-app/native/issues) · [Privacy](https://github.com/poolser-app/native/blob/main/PRIVACY.md)
+[Download for Mac, iPhone and iPad](https://apps.apple.com/app/poolser/id6762252798) · [Product details](https://github.com/poolser-app/native#readme) · [Support](https://github.com/poolser-app/native/issues) · [Privacy](https://github.com/poolser-app/native/blob/main/PRIVACY.md)
 
 ## Repositories
 
